@@ -1,7 +1,7 @@
 # Hi there, I'm Cerynitius 👋
 
 I am a high school developer, currently interning with a research group. 
-I build Python-based projects around LLM applications, agent systems, and practical AI experimentation.
+I focus on infra optimization, and practical AI experimentation.
 
 ## Focus Areas
 
